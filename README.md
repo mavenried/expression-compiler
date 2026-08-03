@@ -1,8 +1,9 @@
-# expression-compiler
-
-Compiles arithmetic expressions (`4+4/3-22`, `a+b*2`, ...) into x86-64
-assembly. Supports `+ - * /`, parentheses, unary minus, and variables.
+<h1 align="center">expression-compiler</h1>
+<p align="center">
+Compiles arithmetic expressions (<code>4+4/3-22</code>, <code>a+b*2</code>, ...) into x86-64
+assembly. Supports <code>+ - * /</code>, parentheses, unary minus, and variables.
 Variables become command-line arguments of the compiled program.
+</p>
 
 ## Build
 
